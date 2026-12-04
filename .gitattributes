@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.png binary
+calibration/peer_audit_6.csv -text
